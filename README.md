@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/d656a20c-c11d-46be-b6fe-e9891b456d10
+View your app in AI Studio: [https://ai.studio/apps/d656a20c-c11d-46be-b6fe-e9891b456d10](https://innershiftco.net/)
 
 ## Run Locally
 
